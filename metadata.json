@@ -1,0 +1,5 @@
+{
+  "name": "AI 展览导览",
+  "description": "拍照即可获得专业、详细的展品语音导览",
+  "requestFramePermissions": ["camera"]
+}
